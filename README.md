@@ -9,81 +9,116 @@ Turning data into meaningful insights through analytics and machine learning.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manas-sahu-426649284">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<a href="https://www.linkedin.com/in/manas-sahu-426649284">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <a href="mailto:manassahu10107@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="mailto:manassahu10107@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-  <a href="https://manas-fitness-tracker.streamlit.app">
-    <img src="https://img.shields.io/badge/Live_Project-Streamlit-red?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  </a>
-
-  <a href="<YOUR_PORTFOLIO_URL>">
-    <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
+<a href="https://manas-fitness-tracker.streamlit.app">
+<img src="https://img.shields.io/badge/Fitness%20Tracker-Live-red?style=for-the-badge&logo=streamlit"/>
+</a>
 </p>
 
 ---
 
-# 🚀 About Me
+# 💡 About Me
 
-I'm a **Final Year BCA student** passionate about **Data Analytics, Machine Learning, and Artificial Intelligence**.
+I’m passionate about exploring data, uncovering patterns, and building intelligent solutions using analytics and machine learning.
 
-I enjoy solving real-world problems by analyzing data, building machine learning models, and developing practical applications with Python.
+My interests lie in data analysis, predictive modeling, and interactive data visualization. I enjoy turning raw data into meaningful insights through practical, real-world projects.
 
-Currently, I'm focused on strengthening my skills in **SQL, Power BI, Machine Learning, and Data Visualization** while building a portfolio of real-world projects.
-
----
+Currently, I'm focused on strengthening my skills in SQL, Power BI, Python, Statistics, and Machine Learning while continuously building projects that reflect industry practices.
 
 # 🛠 Tech Stack
 
-### Languages
+## 🛠 Tech Stack
+
+### Programming
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql"/>
+<img src="https://skillicons.dev/icons?i=python"/>
+<img src="https://skillicons.dev/icons?i=mysql"/>
 </p>
 
-### Data Analytics
+---
+
+### Data Analysis
 
 <p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel"/>
+
 </p>
+
+---
 
 ### Machine Learning
 
 <p>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn"/>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=streamlit"/>
+
 </p>
+
+---
 
 ### Tools
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
 </p>
 
----
+# 🚀 Featured Projects
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-# 📌 Featured Projects
+🏋️ AI-Powered Personal Fitness Tracker
 
-| Project | Description | Technologies |
-|----------|-------------|--------------|
-| 🏋️ **AI-Powered Personal Fitness Tracker** | Predicts calories burned using a Random Forest Regressor with an interactive Streamlit interface. | Python, Streamlit, Pandas, NumPy, Scikit-learn |
-| 🌐 **Personal Portfolio Website** | Responsive portfolio website showcasing projects, certifications, and technical skills. | HTML, CSS, JavaScript |
+Machine Learning Web Application
 
----
+✔ Random Forest Regressor
 
-# 🌱 Currently Learning
+✔ Streamlit Dashboard
+
+✔ Interactive Predictions
+
+🔗 Live Demo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌐 Personal Portfolio
+
+Responsive Portfolio Website
+
+✔ Modern UI
+
+✔ Responsive Design
+
+✔ Project Showcase
+
+🔗 Visit Website
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 📚 Currently Learning
 
 - Advanced SQL
 - Power BI
-- Statistics for Data Analytics
+- Statistics
 - Machine Learning
 - Data Visualization
 
@@ -91,53 +126,53 @@ Currently, I'm focused on strengthening my skills in **SQL, Power BI, Machine Le
 
 # 🎯 2026 Goals
 
-- Build **10+ Data Analytics Projects**
-- Master **SQL & Power BI**
-- Strengthen Machine Learning fundamentals
-- Contribute to Open Source
-- Secure a **Data Analyst** role
+- ✅ Build 10+ Data Analytics Projects
+- ✅ Master SQL
+- ✅ Master Power BI
+- ✅ Learn Advanced Machine Learning
+- ✅ Secure a Data Analyst Role
 
 ---
-
-# 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
 
-<img width="48%" src="https://github-readme-stats.shion.dev/api?username=Manassahu01&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false"/>
+<img width="49%" src="YOUR_STATS_URL"/>
 
-<img width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Manassahu01&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact
-"/>
+<img width="49%" src="YOUR_STREAK_URL"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Manassahu01&theme=tokyonight&hide_border=true"/>
+<img width="60%" src="YOUR_LANG_URL"/>
 
 </p>
-
----
-
 # 🏅 Certifications
 
-- Google Cloud — Introduction to Generative AI
-- IBM — Introduction to Data Analytics
-- HP LIFE — Data Science & Analytics
+- Google Cloud – Introduction to Generative AI
+- IBM – Introduction to Data Analytics
+- HP LIFE – Data Science & Analytics
 - TechSaksham AI Internship
 
 ---
 
-# 📫 Connect With Me
+# 📬 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/manas-sahu-426649284
-- 📧 Email: **manassahu10107@gmail.com**
+📧 **Email**
+
+**manassahu10107@gmail.com**
+
+💼 **LinkedIn**
+
+https://www.linkedin.com/in/manas-sahu-426649284
 
 ---
 
-<p align="center">
+<div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my GitHub Profile!
 
-*"Great insights start with clean data and curious minds."*
+*"Turning raw data into meaningful insights through analytics and machine learning."*
 
-</p>
+</div>
