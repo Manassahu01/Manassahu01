@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./banner.png" alt="Manas Sahu Banner" width="100%">
-</p>
-
 <h1 align="center">Hi 👋, I'm Manas Sahu</h1>
 
 <h3 align="center">
