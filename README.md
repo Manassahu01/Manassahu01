@@ -2,160 +2,122 @@
 
 # Hi, I'm Manas Sahu 👋
 
-### Turning data into insights and ideas into practical AI applications.
+### Curious about data. Excited by AI. Focused on building useful things.
 
-**Data Analytics · Machine Learning · Generative AI**
+**DATA ANALYTICS &nbsp; · &nbsp; MACHINE LEARNING &nbsp; · &nbsp; APPLIED AI**
 
-I enjoy exploring real-world problems, working with data, and building
-projects that make technical ideas easier to use.
-
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manas-sahu-426649284)
-[![Email](https://img.shields.io/badge/Say_hello-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manassahu10107@gmail.com)
-[![GitHub](https://img.shields.io/badge/Explore_my_work-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manassahu01?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manas%20Sahu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manas-sahu-426649284)
+[![Email](https://img.shields.io/badge/Email-Let's%20connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manassahu10107@gmail.com)
+[![Projects](https://img.shields.io/badge/GitHub-Explore%20my%20work-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manassahu01?tab=repositories)
 
 </div>
 
 ---
 
-## 👨‍💻 A little about me
+## 👋 Welcome to my corner of GitHub
 
-I'm an aspiring data professional interested in the space where **data analytics, machine learning, and AI applications** meet.
+I'm an aspiring data professional who enjoys turning questions into projects: exploring a dataset, building a model, or designing an application that makes information easier to use.
 
-I like taking a problem from an initial question to something people can explore—whether that's an interactive dashboard, a prediction API, or an AI-powered application.
+My interests sit across **data analytics, machine learning, and generative AI**. I learn by building, documenting what I discover, and improving each project along the way.
 
-My projects reflect a learning journey across the full workflow:
+> **My approach:** Start with a useful question. Explore the data. Build thoughtfully. Share what the results can—and can't—tell us.
 
-**Understand the problem → Explore the data → Build a solution → Communicate the result**
+### A quick look at my work
 
-- 📊 I work with data to identify patterns and present insights through dashboards.
-- 🤖 I build machine learning projects to explore prediction and model evaluation.
-- 🧠 I experiment with AI applications, retrieval, and practical user experiences.
-- 🌱 I'm continuously improving my foundations in SQL, statistics, and applied AI.
-- 💬 I enjoy discussing data, technology, and ideas that solve useful problems.
+| 📊 Understand | 🤖 Predict | 🧭 Build |
+| :--- | :--- | :--- |
+| Analyze data and communicate patterns with dashboards | Explore machine learning models and make predictions accessible | Turn AI and data workflows into interactive applications |
 
 ---
 
-## 🔎 What you'll find here
+## ✨ Selected work
 
-<table>
-<tr>
-<td width="33%" valign="top">
+Each project starts with a question. Here are a few ways I've explored the answers.
 
-### 📊 Analytics
-Exploring datasets, building data models, and turning business questions into interactive dashboards.
+### 🧭 Career Bhaiya
+**Can career guidance feel more accessible to students?**
 
-</td>
-<td width="33%" valign="top">
+Career Bhaiya is a student workspace for exploring career paths, learning resources, and personal roadmaps—with an AI mentor that can respond in English or Hinglish.
 
-### 🤖 Machine Learning
-Experimenting with regression and classification models, evaluation, and prediction applications.
+<a href="https://github.com/Manassahu01/career-bhaiya-ai-mentor">
+  <img src="https://raw.githubusercontent.com/Manassahu01/career-bhaiya-ai-mentor/main/docs/screenshots/dashboard.png" alt="Career Bhaiya workspace dashboard" width="780">
+</a>
 
-</td>
-<td width="33%" valign="top">
+- 📚 Combines curated career guides with **hybrid retrieval**, source references, and optional web search.
+- 💬 Supports streamed AI responses and a frontend for exploring career resources.
+- 🧪 Includes a placement simulator for demonstrating model behavior.
 
-### 🧠 Applied AI
-Building user-focused applications that bring together AI, information retrieval, and web technologies.
+**Stack:** `React` · `TypeScript` · `FastAPI` · `LangChain` · `FAISS` · `BM25`
 
-</td>
-</tr>
-</table>
+> The placement simulator is an educational demonstration; its dataset and predictions are not validated for real student decisions.
 
----
-
-## 🚀 Featured projects
-
-### 🧭 Career Bhaiya — AI Career Mentor
-
-A student workspace for exploring career paths, planning skills, and getting guidance from an AI assistant in **English or Hinglish**.
-
-The project brings together career discovery, learning resources, roadmaps, and an AI mentor in one application.
-
-**What makes it interesting:**
-
-- Uses **hybrid retrieval** to find relevant information from curated career guides.
-- Provides source references, streamed replies, and optional web search.
-- Combines a React frontend with a FastAPI backend.
-- Includes a placement simulator for exploring model behavior.
-
-> The placement simulator is an educational demonstration. Its dataset and predictions have not been validated for real student decisions.
-
-**Built with:** `React` `TypeScript` `Python` `FastAPI` `LangChain` `FAISS` `BM25`
-
-🔗 [Explore the project](https://github.com/Manassahu01/career-bhaiya-ai-mentor)
+[**Explore Career Bhaiya →**](https://github.com/Manassahu01/career-bhaiya-ai-mentor)
 
 ---
 
 ### 📈 Sales & Customer Performance Dashboard
+**What can a million-plus retail transaction records tell us?**
 
-A Power BI dashboard designed to explore retail sales and customer performance across **time, regions, and product categories**.
+A Power BI dashboard for exploring sales and customer performance across time, locations, and product categories.
 
-The project uses a dataset with **1 million+ transaction line items**, giving me an opportunity to practice analytical modeling and reporting on a larger dataset.
+- 🧩 Models **1 million+ transaction line items** using a star schema.
+- 📐 Uses DAX measures to examine sales, customer activity, and year-over-year changes.
+- 🔎 Brings sales trends and customer insights into interactive report pages.
 
-**What I explored:**
+**Stack:** `Power BI` · `DAX` · `Data Modeling` · `Data Visualization`
 
-- Building a **star schema** with transaction and dimension tables.
-- Creating DAX measures for sales, customers, and year-over-year changes.
-- Presenting trends through separate sales and customer insight pages.
-- Comparing regional and product-category performance.
-
-**Built with:** `Power BI` `DAX` `Data Modeling` `Data Visualization`
-
-🔗 [Explore the dashboard](https://github.com/Manassahu01/Sales_Customer_Performance_Dashboard)
+[**Explore the dashboard →**](https://github.com/Manassahu01/Sales_Customer_Performance_Dashboard)
 
 ---
 
 ### 🎓 Student Placement Prediction API
+**How can a trained model be made accessible through an API?**
 
-A machine learning project that trains a **decision-tree classifier** and serves predictions through a FastAPI application.
+A learning project that trains a decision-tree classifier and serves predictions from structured student inputs through FastAPI.
 
-The goal of this project is to practice moving from model training to an API that can accept structured inputs and return a prediction.
+- ⚙️ Includes a repeatable training workflow and saved model artifacts.
+- 🔌 Provides prediction and health-check endpoints.
+- 📓 Connects notebook exploration with an application-ready API.
 
-**What I explored:**
+**Stack:** `Python` · `scikit-learn` · `FastAPI` · `Jupyter`
 
-- Preparing student data for classification.
-- Creating a repeatable training workflow.
-- Saving and loading model artifacts.
-- Building prediction and health-check endpoints with FastAPI.
-
-**Built with:** `Python` `scikit-learn` `FastAPI` `Jupyter Notebook`
-
-🔗 [Explore the project](https://github.com/Manassahu01/Student_placement_Prediction_app)
+[**Explore the project →**](https://github.com/Manassahu01/Student_placement_Prediction_app)
 
 ---
 
 ### 🏋️ Personal Fitness Tracker
+**How can a model turn fitness inputs into an estimated calorie burn?**
 
-An interactive machine learning application that estimates calories burned using fitness-related inputs and a **Random Forest Regressor**.
+An interactive Streamlit application that uses a Random Forest regressor to estimate calories burned from fitness-related inputs.
 
-**What I explored:**
+- 🧠 Applies regression to a fitness dataset.
+- 🖥️ Presents predictions through an interactive interface.
+- 📊 Includes related records and insights alongside the estimate.
 
-- Applying regression to a health and fitness dataset.
-- Creating an interactive interface with Streamlit.
-- Presenting predictions alongside related records and insights.
+**Stack:** `Python` · `Pandas` · `scikit-learn` · `Streamlit`
 
-**Built with:** `Python` `Pandas` `NumPy` `scikit-learn` `Streamlit`
-
-🔗 [Explore the project](https://github.com/Manassahu01/fitness-tracker-ml) · [Try the live app](https://manas-fitness-tracker.streamlit.app)
+[**Explore the project →**](https://github.com/Manassahu01/fitness-tracker-ml) &nbsp; · &nbsp; [**Open the app ↗**](https://manas-fitness-tracker.streamlit.app)
 
 ---
 
 ### 💼 AI & ML Jobs Analytics Dashboard
+**How can job-related data be explored in one place?**
 
-An interactive Power BI project for exploring job roles, salaries, locations, experience levels, and skills in an AI/ML jobs dataset.
+A Power BI learning project for exploring roles, salaries, locations, experience levels, and skills through interactive reports.
 
-It demonstrates how multiple tables can be connected to create a report with **DAX measures, filters, and interactive visuals**.
+**Stack:** `Power BI` · `DAX` · `Data Modeling`
 
-> This project uses a small, curated dataset for learning and demonstration. It should not be interpreted as a representative study of the job market.
+> The dashboard uses a small, curated dataset. It demonstrates reporting techniques and is not a representative study of the job market.
 
-**Built with:** `Power BI` `DAX` `Data Modeling` `Dashboard Design`
-
-🔗 [Explore the dashboard](https://github.com/Manassahu01/ai-ml-jobs-powerbi)
+[**Explore the dashboard →**](https://github.com/Manassahu01/ai-ml-jobs-powerbi)
 
 ---
 
-## 🛠️ Tools & technologies
+## 🧰 My toolkit
 
-### Data analysis & visualization
+These are the tools I use and explore across my projects and learning journey.
+
+**Data & analysis**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -166,14 +128,14 @@ It demonstrates how multiple tables can be connected to create a report with **D
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-### Machine learning & applied AI
+**Machine learning & AI**
 
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-4051B5?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-### Development & tools
+**Building & collaboration**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -184,42 +146,30 @@ It demonstrates how multiple tables can be connected to create a report with **D
 
 ---
 
-## 🌱 What I'm working towards
+## 🌱 Currently learning & exploring
 
-I'm building my skills step by step, with a focus on creating projects that are useful, understandable, and grounded in solid fundamentals.
+- **Data:** Improving SQL, statistics, data modeling, and dashboard storytelling.
+- **Machine learning:** Developing a stronger understanding of model selection and evaluation.
+- **AI applications:** Exploring retrieval-augmented generation, AI agents, and ways to work with source information.
+- **Better projects:** Practicing clear documentation, thoughtful evaluation, and user-friendly design.
 
-**My current areas of learning:**
+### 🔭 On the horizon: AccessPath AI
 
-- Writing better **SQL queries** and improving analytical thinking.
-- Strengthening **statistics and machine learning** fundamentals.
-- Building clearer **Power BI dashboards** and data stories.
-- Exploring **retrieval-augmented generation and AI agents**.
-- Improving project documentation, evaluation, and user experience.
-
-### 🔭 In the planning stage: AccessPath AI
-
-I'm researching and planning **AccessPath AI**, a scholarship discovery project focused on helping students explore relevant opportunities.
-
-The current work is focused on research, feasibility, and product requirements. I'm interested in exploring how AI and trustworthy source information could make scholarship discovery easier.
+I'm researching **AccessPath AI**, a scholarship discovery project intended to help students explore relevant opportunities. It is currently in the **research and planning stage**, with feasibility and product requirements as the focus.
 
 ---
 
 ## 🤝 Let's connect
 
-I'm interested in opportunities and conversations around **data analytics, data science, machine learning, and applied AI**.
+I'm interested in opportunities and conversations around **data analytics, data science, machine learning, and applied AI**. If you'd like to discuss a project, share feedback, or connect, I'd love to hear from you.
 
-If you'd like to discuss a project, share feedback, or connect:
-
-📩 **Email:** [manassahu10107@gmail.com](mailto:manassahu10107@gmail.com)  
-💼 **LinkedIn:** [Manas Sahu](https://www.linkedin.com/in/manas-sahu-426649284)  
-📂 **More projects:** [Browse my repositories](https://github.com/Manassahu01?tab=repositories)
-
----
+📩 [Email me](mailto:manassahu10107@gmail.com) &nbsp; · &nbsp; 💼 [Connect on LinkedIn](https://www.linkedin.com/in/manas-sahu-426649284) &nbsp; · &nbsp; 📂 [Browse all repositories](https://github.com/Manassahu01?tab=repositories)
 
 <div align="center">
 
-### Thanks for stopping by! 👋
+---
 
-*Always learning, building, and looking for better questions to ask.*
+**Thanks for visiting!**  
+*Keep asking questions. Keep building.* ✨
 
 </div>
